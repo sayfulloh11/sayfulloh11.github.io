@@ -8,21 +8,23 @@ Personal portfolio site of **Sayfullokh Khurbaev** — Senior AI Engineer (Compu
 - **LinkedIn:** https://www.linkedin.com/in/sayfullokh/
 - **Email:** sayfulloh15@gmail.com
 
-## Highlights
+## v3 highlights
 
-- **Hero + impact metrics** — automated QA tests (1,000+), edge CV (82.6 mAP@50 at 25–30 FPS), projected 36× faster semantic dedup, 4 co-authored publications, 183 FastAPI endpoints (Rafiq, 334 tests).
-- **Production systems architecture** — five-stage pipeline diagram: Data Ingestion & QA Gates → Auto-Labeling & Active Learning → Training & Evaluation → Edge Export (ONNX / TFLite / Docker) → Human-in-the-Loop Multi-Agent Ops.
-- **Live open-source demo gallery** — recorded pipeline output (GIF) from three public repositories: `autolabel-copilot`, `autonomous-driving-traffic-light-detection`, `realtime-multiclass-anomaly-detection`.
-- **Experience, skills, projects, publications, education & research** — plus an "Application Domains" second page with an honest transfer map.
-- **EN / UZ / KO** language switcher and light/dark-friendly dark editorial theme; responsive desktop + mobile.
+- **Hero (HR lens):** availability badge (`South Korea · Open to GCC Relocation — On-site / Hybrid / Remote`), one primary CTA — **Download CV (PDF)** — with ghost Email / LinkedIn / GitHub / phone links above the fold.
+- **Impact metrics strip:** 515 automated tests across 9 public repos, 1,000+ QA tests at SWM DQP, 200K+ traffic-light frames governed, 82.6 mAP@50 edge CV (KT pole-safety), 4 co-authored publications.
+- **Open-Source Production Suite (CTO lens):** all 9 live MIT-licensed CV repositories — utility-pole-safety-yolo, edge-object-detection-benchmark, industrial-segmentation-suite, vision-classification-pipeline, zero-shot-visual-anomaly, crowd-counting-density-map, autolabel-copilot, autonomous-driving-traffic-light-detection, realtime-multiclass-anomaly-detection — with **515 offline pytest tests** (96+65+43+35+66+56+76+23+55), real latency / accuracy numbers, real overlays & GIFs, repo + run-record links, and a filter chip row (All / Detection & Tracking / Segmentation & Anomaly / Smart-City & Crowd / Data QA & Agents).
+- **Principal-engineer honesty panel:** "How to read these numbers" separates real pretrained-model runs (YOLOv8n COCO128, hotosm pole YOLOv8s, ResNet-18) from heuristic baselines and synthetic evaluations; each repo card carries its own honest note (no mAP without ground truth, oracle detections stand-in, etc.).
+- **Experience (CEO lens):** crisp timeline with a "Why it mattered" business-impact line for each role, bold outcomes, and real repo output thumbnails where they match (traffic-light tracking, pole-inspection grid).
+- **Application Domains:** trimmed cards with business-value framing (GCC smart-city crowd safety, Arabic-first OCR, industrial defect inspection) and real repo visuals for Traffic & Smart City and Industrial Safety & Quality.
+- **EN / UZ / KO** switcher across every section; responsive desktop + mobile; single-accent dark slate palette with WCAG-friendly contrast.
 
 ## Files
 
-- `index.html` — page markup + trilingual data (EN / UZ / KO), ~60 KB (images and CSS are external).
-- `assets/site.css` — stylesheet.
+- `index.html` — page markup + trilingual data (EN / UZ / KO), ~75 KB (images and CSS are external).
+- `assets/site.css` — stylesheet (8px spacing grid, restrained palette, 16:10 media frames).
 - `assets/portrait.jpg` — hero portrait.
-- `assets/cards/` — card images used across experience, skills and application domains.
-- `assets/demos/` — optimized demo GIFs for the open-source gallery (~440 px, 64 colors).
+- `assets/demos/` — real run outputs from the 9 public repos (≤800 px wide JPGs, q80; GIFs ≤500 KB, padded to 16:10) — 14 files.
+- `assets/cards/` — illustrative images still used for skills/domains that have no matching repo visual (12 files).
 - `cv.pdf` — the downloadable CV behind the "Download CV (PDF)" button.
 
 Pushing to `main` publishes the site automatically through GitHub Pages.
