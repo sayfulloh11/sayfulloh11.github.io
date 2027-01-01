@@ -528,7 +528,7 @@ function render(){
 
  h+='<section id="experience"><div class="sec-head"><div class="kick">'+d.expKick+'</div><h2>'+d.expH+'</h2><p>'+d.expP+'</p></div><div class="exp-list">'
   +d.exp.map(function(e,i){
-    return '<article class="exp"><div class="exp-media"><video class="sample-vid" muted loop playsinline webkit-playsinline preload="none" poster="'+e.img+'" data-src="'+e.img.replace(".jpg",".mp4")+'" aria-label="'+e.role+" — "+e.org+'"></video>'
+    return '<article class="exp"><div class="exp-media"><img class="sample-vid" src="'+e.img+'" alt="'+e.role+" — "+e.org+'">'
     +'<canvas class="det" data-i="'+i+'"></canvas><span class="sample-tag">'+d.sample+'</span></div>'
     +'<div class="exp-body"><div class="exp-top"><h3>'+e.role+'</h3><span class="period">'+e.period+'</span></div>'
     +'<div class="org">'+e.org+' <span class="place">· '+e.place+'</span></div>'
@@ -538,7 +538,7 @@ function render(){
 
  h+='<section id="skills"><div class="sec-head"><div class="kick">'+d.skKick+'</div><h2>'+d.skH+'</h2><p>'+d.skP+'</p></div><div class="grid">'
   +d.skills.map(function(s){
-    return '<article class="card"><div class="card-media"><video class="sample-vid" muted loop playsinline webkit-playsinline preload="none" poster="'+s.img+'" data-src="'+s.img.replace(".jpg",".mp4")+'" aria-label="'+s.t+'"></video><span class="sample-tag">'+d.sample+'</span></div>'
+    return '<article class="card"><div class="card-media"><img class="sample-vid" src="'+s.img+'" alt="'+s.t+'"><span class="sample-tag">'+d.sample+'</span></div>'
     +'<div class="card-body"><h3>'+s.t+'</h3><p>'+s.d+'</p>'+chips(s.tech)
     +'<div class="proof"><b>'+d.proofL+'</b>'+s.proof+'</div></div></article>'}).join("")
   +'</div></section>';
